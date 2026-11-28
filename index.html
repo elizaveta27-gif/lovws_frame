@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love in Frames — свадебное приглашение</title>
+<meta name="description" content="Демонстрационное свадебное приглашение Анны и Дмитрия.">
+<style>
+@font-face{font-family:Frames Serif;src:url('./assets/CormorantGaramond-400.ttf');font-display:swap}
+@font-face{font-family:Frames Sans;src:url('./assets/Manrope-400.ttf');font-display:swap}
+@font-face{font-family:Frames Script;src:url('./assets/Nicoletta-Script-SHA.otf');font-display:swap}
+body{margin:0;background:#f5f1e9}.lf{--paper:#f5f1e9;--ink:#39332f;--wine:#702e3d;--line:#cfc5ba;--blue:#b8c5cf;background:var(--paper);color:var(--ink);font:14px/1.85 'Frames Sans',sans-serif;overflow-wrap:anywhere}.lf *{box-sizing:border-box}.lf h1,.lf h2,.lf h3,.lf p,.lf figure{margin:0}.lf a{color:inherit}.lf img{display:block;width:100%;height:100%;object-fit:cover}.lf h1,.lf h2,.lf h3{font-family:'Frames Serif',Georgia,serif;font-weight:400;line-height:1.03}.lf h2{font-size:clamp(44px,5.1vw,72px);letter-spacing:-.035em}.lf h3{font-size:29px}.lf .lf-script{font:13px/1.6 'Frames Sans',sans-serif;margin-bottom:25px;color:var(--wine)}.lf .lf-prose{max-width:470px;margin-top:25px}.lf .lf-small{font-size:12px;line-height:1.8;margin-top:24px;max-width:360px}.lf-section{padding:105px max(7%,calc((100% - 1080px)/2))}.lf-top{height:80px;padding:0 5%;display:flex;justify-content:space-between;align-items:center;font-size:11px}.lf-top a{text-decoration:none}.lf-top>a:first-child{font:italic 24px 'Frames Serif',serif}.lf-top>span{font-size:11px;color:#74685e}.lf-cover{position:relative;max-width:1440px;margin:auto;padding:25px 5% 75px;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:3%;min-height:760px}.lf-cover-copy{position:relative;z-index:1;padding:25px 0}.lf-cover-invitation{font-size:12px;margin-bottom:35px!important;max-width:270px}.lf-cover h1{font-size:clamp(70px,8.3vw,122px);line-height:.94;letter-spacing:-.055em;color:var(--wine);max-width:650px}.lf-cover-note{font-size:13px;margin-top:35px!important;max-width:330px}.lf-date{font:30px 'Frames Serif',serif;margin-top:28px!important}.lf .lf-link{display:inline-flex;align-items:center;gap:30px;font-size:11px;padding:14px 0;border-bottom:1px solid var(--wine);text-decoration:none;margin-top:30px;color:var(--wine)}.lf-link span{font-size:22px}.lf-cover-photo{height:620px;position:relative}.lf-cover-photo img{object-position:50% 58%}.lf-cover-photo figcaption{position:absolute;bottom:24px;left:-35px;color:var(--paper);background:var(--wine);font:italic 24px 'Frames Serif',serif;padding:14px 24px}.lf-letter{max-width:920px;text-align:center;margin:auto;padding-top:90px;padding-bottom:100px}.lf-letter h2{max-width:760px;margin:auto}.lf-letter .lf-prose{margin:30px auto 0;max-width:560px}.lf-sign{font:36px 'Frames Script',cursive;color:var(--wine);display:block;margin-top:30px}.lf-date-section{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.lf-date-repeat{font:38px 'Frames Serif',serif;color:var(--wine);margin-top:28px!important}.lf-calendar{text-align:center;max-width:370px;width:100%;justify-self:end;padding:15px 0}.lf-calendar h3{font-size:34px;margin-bottom:25px;text-transform:none}.lf-week,.lf-calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.lf-week{font-size:10px;padding-bottom:14px;margin-bottom:12px;border-bottom:1px solid var(--line)}.lf-calendar-days>span{aspect-ratio:1;display:grid;place-items:center;font-size:13px;position:relative}.lf-calendar-days .lf-selected{color:var(--wine);font-weight:bold}.lf-selected::before{content:'';position:absolute;inset:1px;border:1px solid var(--wine);border-radius:48% 45% 44% 48%;transform:rotate(-15deg)}.lf-selected::after{content:'♥';position:absolute;right:-3px;top:-8px;font-size:12px;background:var(--paper);color:var(--wine)}.lf-calendar .lf-script{font:italic 21px 'Frames Serif',serif;margin:25px 0 0;color:var(--wine)}.lf-venue{display:grid;grid-template-columns:1.2fr 1fr;gap:75px;align-items:center}.lf-venue-photo img{aspect-ratio:4/5;height:auto;filter:saturate(.35)}.lf-venue-photo figcaption{font-size:10px;margin-top:15px;color:#70645b}.lf-venue-copy>[data-block-id=venue-address]{margin-top:23px;font-size:12px}.lf .lf-button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:12px 29px;border:1px solid var(--wine);background:transparent;color:var(--wine);font:12px/1.5 'Frames Sans',sans-serif;text-decoration:none;cursor:pointer;margin-top:25px;border-radius:0;transition:background .2s,color .2s}.lf .lf-button:hover{background:var(--wine);color:var(--paper)}.lf :focus-visible{outline:3px solid #58718a;outline-offset:5px}.lf-program{display:grid;grid-template-columns:1fr 1.2fr;gap:100px;background:#eae5dc}.lf-program h2{color:var(--wine)}.lf-program .timeline-item{display:grid;grid-template-columns:76px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid #c3b6aa}.lf-program .timeline-item:first-child{padding-top:0}.lf-program .timeline-time{font:29px 'Frames Serif',serif;color:var(--wine)}.lf-program h3{font-size:29px}.lf-program .timeline-desc{font-size:12px;line-height:1.8;margin-top:10px;max-width:320px}.lf-interlude{position:relative;height:440px;max-width:1440px;margin:0 auto!important}.lf-interlude img{filter:saturate(.45);object-position:50% 53%}.lf-interlude figcaption{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fffdf7;font:italic clamp(32px,4.5vw,65px)/1.1 'Frames Serif',serif;padding:25px;background:#0002}.lf-dress{text-align:center;max-width:1000px;margin:auto}.lf-dress .lf-prose{margin:25px auto 0;max-width:520px}.lf-swatches{display:flex;justify-content:center;gap:22px;max-width:530px;margin:38px auto 0}.lf-swatches>div{flex:1;font-size:10px;min-width:0}.lf-swatches i{display:block;height:75px;margin-bottom:12px}.lf-dress .lf-small{margin:25px auto 0}.lf-wishes{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:45px;border-top:1px solid var(--line);padding-top:70px;padding-bottom:75px}.lf-wishes h2{font-size:43px}.lf-wishes h3{font-size:29px;color:var(--wine);margin-bottom:18px}.lf-wishes p{font-size:12px}.lf-rsvp{display:grid;grid-template-columns:1fr 1fr;gap:95px;background:#e8ecec}.lf-rsvp h2{color:var(--wine)}.lf-form-paper{padding-top:5px}.lf form>label,.lf legend{display:block;font-size:12px;margin-bottom:8px}.lf input:not([type=radio]),.lf textarea,.lf select{display:block;width:100%;min-width:0;border:0;border-bottom:1px solid #8b8781;background:transparent;color:var(--ink);padding:12px 0;font:16px 'Frames Sans',sans-serif;border-radius:0;margin-bottom:25px}.lf textarea{resize:vertical}.lf fieldset{border:0;padding:0;margin:0 0 25px;min-width:0}.lf fieldset label{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:12px;cursor:pointer}.lf input[type=radio]{width:18px;height:18px;accent-color:var(--wine);flex-shrink:0}.lf form .lf-button{width:100%;background:var(--wine);color:var(--paper);margin-top:0}.lf #formMessage,.lf #rsvp-error{font-size:13px;margin-top:14px}.lf-footer{text-align:center;position:relative;padding-top:80px;padding-bottom:65px}.lf-footer-photo{width:210px;height:265px;margin:0 auto 35px;overflow:hidden}.lf-footer-photo img{object-position:50% 65%;transform:scale(1.25)}.lf-footer .lf-script{font:32px 'Frames Script',cursive;margin-bottom:20px}.lf-footer h2{font-size:clamp(45px,6vw,78px);color:var(--wine)}.lf-footer p:not(.lf-script){font-size:12px;margin-top:25px}.lf-footer>a{display:inline-block;margin-top:45px;font-size:11px;text-decoration:none}.lf-cover-copy{animation:lf-enter .8s ease-out}@keyframes lf-enter{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:800px){.lf-top{height:62px;padding:0 7%}.lf-top>span{display:none}.lf-cover{grid-template-columns:1fr;padding:20px 7% 55px;gap:30px;min-height:0}.lf-cover-copy{text-align:center;padding:10px 0 0}.lf-cover-invitation{margin:0 auto 22px!important;font-size:10px}.lf-cover h1{font-size:clamp(57px,10.7vw,85px);max-width:600px;margin:auto}.lf-cover-note{margin:20px auto 0!important;font-size:12px}.lf-date{font-size:27px;margin-top:18px!important}.lf .lf-link{margin-top:12px;padding:9px 0;gap:20px}.lf-cover-photo{height:540px;width:100%;max-width:550px;justify-self:center}.lf-cover-photo figcaption{left:-12px;bottom:22px;font-size:22px;padding:10px 20px}.lf-section{padding:65px 7%}.lf h2{font-size:48px}.lf-letter{padding-top:25px;padding-bottom:65px}.lf-date-section{grid-template-columns:1fr;gap:35px}.lf-date-section>div:first-child{text-align:center}.lf-date-section .lf-prose{margin:25px auto 0}.lf-calendar{justify-self:center;max-width:340px}.lf-venue{grid-template-columns:1fr;gap:35px}.lf-venue-photo{max-width:600px;width:100%;justify-self:center}.lf-venue-photo img{aspect-ratio:5/4}.lf-venue-copy{text-align:center}.lf-venue-copy .lf-prose,.lf-venue-copy .lf-small{margin-left:auto;margin-right:auto}.lf-program{grid-template-columns:1fr;gap:35px}.lf-program h2 br{display:none}.lf-program .timeline-item{grid-template-columns:65px 1fr;gap:24px}.lf-interlude{height:300px}.lf-wishes{grid-template-columns:1fr;gap:30px}.lf-wishes h2{max-width:350px}.lf-wishes>div{padding-top:24px;border-top:1px solid var(--line)}.lf-rsvp{grid-template-columns:1fr;gap:35px}.lf-swatches{gap:12px}.lf-swatches i{height:65px}.lf-footer-photo{width:180px;height:225px}}
+@media(max-width:420px){.lf{font-size:13px}.lf-top>a:first-child{font-size:21px}.lf-cover{padding-top:12px}.lf-cover h1{font-size:clamp(51px,14.5vw,61px)}.lf-cover-photo{height:390px}.lf-cover-note{max-width:270px;font-size:11px}.lf-cover-invitation{font-size:9px}.lf-cover-photo figcaption{font-size:20px}.lf h2{font-size:42px}.lf-section{padding-left:8%;padding-right:8%}.lf-calendar-days{gap:6px}.lf-program h3{font-size:26px}.lf-program .timeline-item{gap:15px;grid-template-columns:60px 1fr}.lf-swatches{gap:8px}.lf-swatches i{height:55px}.lf-swatches>div{font-size:9px}.lf-interlude{height:250px}.lf-wishes h2{font-size:40px}}
+@media(prefers-reduced-motion:reduce){.lf *,.lf *::before,.lf *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){body:has(>.lf)>div:has(>#_preview_edit_btn){padding:0 12px!important;gap:12px}body:has(>.lf)>div:has(>#_preview_edit_btn)>span{display:none}body:has(>.lf) #_preview_edit_btn{padding:10px 15px!important}}
+
+.lf-lookbook{max-width:610px;margin:35px auto 0!important}.lf-lookbook img{height:auto;max-height:340px;object-fit:cover;filter:saturate(.5)}
+
+/* Consistent section widths: capped sections must not inherit viewport gutters. */
+@font-face{font-family:Frames Names;src:url('./assets/MarckScript-Regular.ttf');font-display:swap}
+.lf-section{padding-top:64px;padding-bottom:64px}
+.lf-letter{width:min(100%,1000px);max-width:1000px;padding:48px 40px 64px;margin-inline:auto}
+.lf-letter h2{max-width:800px;text-wrap:balance;overflow-wrap:normal;font-size:clamp(39px,4.5vw,62px)}
+.lf-letter .lf-prose{max-width:610px}
+.lf-dress{width:min(100%,1120px);max-width:1120px;padding:64px 40px;margin-inline:auto}
+.lf .lf-lookbook{width:100%;max-width:920px;margin-top:28px!important}
+.lf-lookbook img{width:100%;max-height:none;aspect-ratio:3/2;object-fit:cover;filter:none}
+.lf-cover{min-height:690px;padding-bottom:40px}
+.lf-cover h1{font-family:'Frames Names',cursive;font-size:clamp(68px,7.6vw,112px);letter-spacing:-.025em;line-height:1.13;font-weight:400}
+.lf-cover-photo{height:590px}
+.lf-footer{padding-top:56px;padding-bottom:50px}
+.lf-footer-photo{width:min(100%,780px);height:440px;margin:0 auto 36px;position:relative;overflow:hidden}
+.lf-footer-photo img{object-position:center;transform:none;filter:contrast(.95)}
+.lf-footer-photo::after{content:'';position:absolute;inset:12px;border:1px solid #f5f1e977;pointer-events:none}
+.lf-letter::before{content:'♡';display:block;font:38px/1 'Frames Serif',serif;color:var(--wine);margin-bottom:22px}
+.lf-program{border-top:1px solid #c3b6aa;border-bottom:1px solid #c3b6aa}
+.lf-date-section{position:relative}
+.lf-date-repeat{display:inline-block;border-bottom:1px solid var(--wine);padding-bottom:8px}
+.lf-swatches i{border-radius:50% 50% 3px 3px;transition:transform .25s}
+.lf-swatches>div:hover i{transform:translateY(-6px)}
+.lf .lf-link span{transition:transform .25s}.lf-link:hover span{transform:translateY(5px)}
+.lf-cover-photo img{animation:lf-photo-arrive 1.3s ease-out both}
+@keyframes lf-photo-arrive{from{opacity:.65;transform:scale(1.025)}to{opacity:1;transform:scale(1)}}
+@supports(animation-timeline:view()){
+ .lf-venue-photo img,.lf-interlude img,.lf-footer-photo img{animation:lf-photo-scroll linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+ @keyframes lf-photo-scroll{from{transform:scale(1.04);filter:saturate(.4)}to{transform:scale(1);filter:saturate(.7)}}
+ .lf-letter::before{animation:lf-heart-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+ @keyframes lf-heart-reveal{from{transform:scale(.75) rotate(-12deg);opacity:.3}to{transform:scale(1) rotate(0);opacity:1}}
+}
+@media(max-width:800px){.lf-section{padding-top:46px;padding-bottom:46px}.lf-letter,.lf-dress{width:100%;padding:42px 7%}.lf-cover{min-height:0;padding-bottom:32px}.lf-cover h1{font-size:clamp(62px,10.5vw,88px)}.lf-cover-photo{height:490px}.lf-footer-photo{height:360px}.lf-letter h2{font-size:clamp(36px,6vw,48px)}.lf-cover-photo{overflow:hidden}.lf-cover-photo figcaption{left:0}.lf-footer{padding-top:40px}.lf-lookbook img{aspect-ratio:3/2}}
+@media(max-width:420px){.lf-cover h1{font-size:clamp(49px,14vw,59px)}.lf-cover-photo{height:380px}.lf-footer-photo{height:280px}.lf-letter,.lf-dress{padding-inline:7%}.lf-letter h2{font-size:38px}.lf-swatches i{height:55px}}
+@media(prefers-reduced-motion:reduce){.lf *,.lf *::before,.lf *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.lf-venue-photo,.lf-interlude{overflow:hidden}
+
+/* A native checkbox opens the envelope even when scripts are unavailable. */
+.lf-envelope-toggle{position:fixed;top:18px;left:18px;width:1px;height:1px;opacity:0;z-index:2100}
+.lf-envelope{--seal-radius:clamp(42px,7vw,130px);position:fixed;inset:0;z-index:2000;background:#642634;display:block;cursor:pointer;isolation:isolate;overflow:hidden;transition:visibility 0s 1.5s,background .4s 1.1s}
+.lf-envelope-half,.lf-envelope-seal{position:absolute;inset:0;background-image:url('./assets/envelope.webp');background-size:cover;background-position:center;pointer-events:none}
+.lf-envelope-half{transition:transform 1.15s cubic-bezier(.45,0,.2,1) .25s;mask-image:radial-gradient(circle at center,transparent 0 calc(var(--seal-radius) - 2px),#000 var(--seal-radius))}
+.lf-envelope-left{clip-path:inset(0 50% 0 0);transform-origin:left center}
+.lf-envelope-right{clip-path:inset(0 0 0 50%);transform-origin:right center}
+.lf-envelope-seal{clip-path:circle(var(--seal-radius) at center);transition:opacity .25s,transform .4s;z-index:2}
+.lf-envelope-message{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#f7eedb;padding:28px;z-index:3;pointer-events:none;background:linear-gradient(#35151e66,transparent 38%,transparent 57%,#35151e88)}
+.lf-envelope-message>span:first-child{position:absolute;top:12%;font:13px 'Frames Sans',sans-serif}
+.lf-envelope-message strong{position:absolute;top:19%;font:clamp(32px,5vw,60px)/1.1 'Frames Serif',serif;font-weight:400}
+.lf-envelope-action{position:absolute;bottom:14%;border:1px solid #d9bc82;padding:14px 27px;color:#f7eedb;font:13px 'Frames Sans',sans-serif;background:#572330dd;pointer-events:auto;min-height:48px}
+.lf-envelope-message small{position:absolute;bottom:8%;font-size:11px;color:#f7eedb}
+.lf-envelope-toggle:focus-visible+.lf-envelope .lf-envelope-action{outline:3px solid #f5dc9c;outline-offset:5px}
+.lf-envelope-toggle:not(:checked)~.lf-pages{visibility:hidden}
+.lf-envelope-toggle:checked+.lf-envelope{visibility:hidden;pointer-events:none;background:transparent}
+.lf-envelope-toggle:checked+.lf-envelope .lf-envelope-left{transform:translateX(-52%) rotateY(-25deg)}
+.lf-envelope-toggle:checked+.lf-envelope .lf-envelope-right{transform:translateX(52%) rotateY(25deg)}
+.lf-envelope-toggle:checked+.lf-envelope .lf-envelope-seal{opacity:0;transform:translateY(25px) scale(.8)}
+.lf-envelope-toggle:checked+.lf-envelope .lf-envelope-message{opacity:0;transition:opacity .2s}
+body:has(.lf-envelope-toggle:not(:checked)){overflow:hidden}
+body:has(.lf-envelope-toggle:not(:checked))>div:has(#_preview_edit_btn){visibility:hidden}
+/* The editor always shows the editable invitation directly. */
+body:has(#save-invitation-btn) .lf-envelope,body:has(#save-invitation-btn) .lf-envelope-toggle{display:none}
+body:has(#save-invitation-btn) .lf-pages{visibility:visible!important}
+body:has(#save-invitation-btn){overflow:auto}
+.lf-top{border-top:5px solid var(--wine);border-bottom:1px solid #702e3d33;height:86px;background:#eee5dc}
+.lf-top>a:first-child{display:flex;align-items:center;gap:11px;color:var(--wine)}
+.lf-header-seal{font:27px/1 'Frames Serif',serif;display:grid;place-items:center;width:40px;height:40px;border:1px solid #a58a55;border-radius:50%;background:#f5f1e9;box-shadow:inset 0 0 0 3px #eee5dc}
+.lf-top .lf-header-rsvp{background:var(--wine);color:var(--paper);padding:10px 20px;border:1px solid var(--wine);min-height:42px;display:flex;align-items:center;transition:background .2s}
+.lf-top .lf-header-rsvp:hover{background:#4d1f2a}
+@supports(animation-timeline:view()){
+ .lf-program .timeline-item{animation:lf-program-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 85%}
+ @keyframes lf-program-reveal{from{opacity:.45;transform:translateX(16px)}to{opacity:1;transform:none}}
+ .lf-calendar .lf-selected::before{animation:lf-ring-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+ @keyframes lf-ring-reveal{from{transform:rotate(-70deg) scale(.75);opacity:.25}to{transform:rotate(-15deg) scale(1);opacity:1}}
+}
+@media(max-width:600px){.lf-top{height:72px;padding-inline:5%;gap:12px}.lf-top>a:first-child{font-size:19px;gap:7px}.lf-header-seal{width:30px;height:30px;font-size:23px}.lf-top .lf-header-rsvp{font-size:10px;padding:9px 12px}.lf-envelope-message strong{top:22%;max-width:280px}.lf-envelope-message>span:first-child{top:14%}.lf-envelope-action{bottom:18%}.lf-envelope-message small{bottom:11%}}
+@media(prefers-reduced-motion:reduce){.lf *,.lf *::before,.lf *::after{animation:none!important;transition:none!important}.lf-envelope-toggle:checked+.lf-envelope{display:none}}
+.lf-envelope{--seal-radius:calc(max(100vw,66.667dvh)*.115)}
+.lf-envelope-toggle:checked{visibility:hidden}
+
+.lf input.lf-envelope-toggle{width:1px;height:1px;min-width:0;padding:0;margin:0;border:0}
+
+/* A continuous thread ties the day's moments together. */
+.lf-program{display:block;position:relative;background:#eee5dc;border:0;padding-top:60px;padding-bottom:60px}
+.lf-program-heading{text-align:center;max-width:820px;margin:0 auto 38px}
+.lf-program-heading .lf-script{margin-bottom:15px;font-size:11px}
+.lf-program .lf-program-heading h2{font-size:clamp(40px,4.7vw,64px);color:var(--wine);text-wrap:balance}
+.lf-program-heading::after{content:'♡';display:block;width:190px;margin:20px auto 0;color:var(--wine);font:25px/1 'Frames Serif',serif;background:linear-gradient(var(--wine),var(--wine)) left center/65px 1px no-repeat,linear-gradient(var(--wine),var(--wine)) right center/65px 1px no-repeat}
+.lf-program .timeline{position:relative;width:min(100%,860px);margin:auto;padding:8px 0 15px;isolation:isolate}
+.lf-program .timeline::before,.lf-program .timeline::after{content:'';position:absolute;width:1px;left:50%;top:27px;bottom:40px;background:#b39a8b;z-index:-1}
+.lf-program .timeline::after{background:var(--wine);transform-origin:top}
+.lf-program .timeline-item,.lf-program .timeline-item:first-child{display:block;position:relative;width:50%;padding:0 58px 20px 0;text-align:right;border:0;min-height:144px;margin:0;box-sizing:border-box}
+.lf-program .timeline-item:nth-child(even){margin-left:50%;padding:0 0 20px 58px;text-align:left}
+.lf-program .timeline-item+.timeline-item{margin-top:-32px}
+.lf-program .timeline-item::before{content:'';position:absolute;right:-5px;left:auto;top:19px;width:9px;height:9px;border:1px solid var(--wine);border-radius:50%;background:#d5b98b;box-shadow:0 0 0 5px #eee5dc;z-index:2}
+.lf-program .timeline-item:nth-child(even)::before{left:-5px;right:auto}
+.lf-program .timeline-item::after{content:'';position:absolute;right:12px;top:23px;width:29px;height:1px;background:#b39a8b}
+.lf-program .timeline-item:nth-child(even)::after{left:12px;right:auto}
+.lf-program .timeline-item:last-of-type::before{background:var(--wine)}
+.lf-program .timeline-time{display:block;font:43px/1.15 'Frames Names','Frames Serif',serif;color:var(--wine);margin-bottom:7px}
+.lf-program .timeline-title{font-size:28px;color:var(--ink);line-height:1.15}
+.lf-program .timeline-desc{font-size:12px;line-height:1.75;max-width:300px;margin:10px 0 0 auto}
+.lf-program .timeline-item:nth-child(even) .timeline-desc{margin-left:0;margin-right:auto}
+.lf-program .timeline-item:last-of-type{padding-bottom:0;min-height:120px}
+.lf-program .timeline-delete-btn{z-index:5}
+.lf-program .timeline>button{position:relative;margin-top:30px;z-index:5}
+@supports(animation-timeline:view()){
+ .lf-program .timeline::after{animation:lf-thread-draw linear both;animation-timeline:view();animation-range:entry 15% exit 60%}
+ @keyframes lf-thread-draw{from{transform:scaleY(.12)}to{transform:scaleY(1)}}
+ .lf-program .timeline-item{animation:lf-moment-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+ @keyframes lf-moment-reveal{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:680px){
+ .lf-program{padding-top:42px;padding-bottom:42px}
+ .lf-program-heading{margin-bottom:30px}.lf-program-heading .lf-script{font-size:10px;max-width:250px;margin:0 auto 13px}.lf-program .lf-program-heading h2{font-size:43px}
+ .lf-program .timeline{max-width:440px;padding-top:6px}
+ .lf-program .timeline::before,.lf-program .timeline::after{left:12px;top:25px;bottom:45px}
+ .lf-program .timeline-item,.lf-program .timeline-item:first-child,.lf-program .timeline-item:nth-child(even){width:100%;margin:0;padding:0 0 30px 48px;text-align:left;min-height:0}
+ .lf-program .timeline-item+.timeline-item{margin-top:0}
+ .lf-program .timeline-item::before,.lf-program .timeline-item:nth-child(even)::before{left:8px;right:auto;top:18px;width:8px;height:8px}
+ .lf-program .timeline-item::after,.lf-program .timeline-item:nth-child(even)::after{left:27px;right:auto;top:22px;width:12px}
+ .lf-program .timeline-time{font-size:37px;margin-bottom:4px}
+ .lf-program .timeline-title{font-size:27px}
+ .lf-program .timeline-desc,.lf-program .timeline-item:nth-child(even) .timeline-desc{margin:8px 0 0;max-width:320px;font-size:12px}
+ .lf-program .timeline-item:last-of-type{min-height:0;padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){.lf-program .timeline-item,.lf-program .timeline::after{animation:none!important;transform:none!important;opacity:1!important}}
+
+/* Correspondence accents: an embossed seal and a reply card. */
+.lf-cover h1{font-family:var(--lf-names-family,'Frames Names'),cursive}
+.lf-footer p[data-block-id="footer-names"]{font-family:var(--lf-names-family,'Frames Names'),cursive;font-size:clamp(27px,3.6vw,42px);line-height:1.35;color:var(--wine);margin-top:22px}
+.lf .lf-link{border:0;padding:0;display:inline-flex;align-items:center;gap:18px;margin-top:27px;text-decoration:none;min-height:70px}
+.lf .lf-link .lf-link-seal{position:relative;display:grid;place-items:center;width:66px;height:66px;flex-shrink:0;border-radius:43% 48% 45% 46%;background:radial-gradient(ellipse at 35% 28%,#934d5a,var(--wine) 65%,#4a1d2a);color:#f8e9cd;box-shadow:1px 3px 0 #4a1d2a,0 5px 10px #702e3d22;font:28px/1 'Frames Serif',serif;transform:rotate(-7deg);transition:transform .3s,box-shadow .3s}
+.lf-link-seal::after{content:'';position:absolute;inset:7px;border:1px solid #dcbf8688;border-radius:50%;box-shadow:inset 0 0 0 2px #4a1d2a44}
+.lf .lf-link .lf-link-label{font:12px/1.6 'Frames Sans',sans-serif;text-align:left;transform:none}
+.lf-link-label small{display:block;font:italic 19px/1.5 'Frames Serif',serif;margin-top:3px;color:#6c5b50}
+.lf .lf-link:hover .lf-link-seal{transform:rotate(5deg) translateY(3px);box-shadow:0 1px 0 #4a1d2a,0 2px 5px #702e3d33}
+.lf .lf-link:hover .lf-link-label{transform:none}
+.lf-rsvp{background:#e8ecec;gap:70px;align-items:center;position:relative}
+.lf-rsvp-copy{position:relative;padding-top:24px}
+.lf-rsvp-copy h2{max-width:490px}
+.lf-rsvp-postmark{width:116px;height:116px;border:1px solid #702e3d77;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;transform:rotate(-12deg);color:var(--wine);margin-bottom:28px;position:relative}
+.lf-rsvp-postmark::before{content:'';position:absolute;inset:5px;border:1px dashed #702e3d55;border-radius:50%}
+.lf-rsvp-postmark span{font:italic 15px/1.1 'Frames Serif',serif}.lf-rsvp-postmark b{font:31px/1 'Frames Serif',serif;font-weight:400}
+.lf-rsvp-envelope{position:relative;padding:0 14px 42px;isolation:isolate}
+.lf-rsvp-envelope::before{content:'';position:absolute;inset:65px 0 0;background:var(--wine);z-index:-2;box-shadow:0 12px 25px #39332f16}
+.lf-rsvp-envelope::after{content:'';position:absolute;left:0;right:0;bottom:0;height:95px;background:linear-gradient(150deg,#9b5966,#702e3d);clip-path:polygon(0 0,50% 48%,100% 0,100% 100%,0 100%);z-index:1;pointer-events:none}
+.lf-rsvp .lf-form-paper{position:relative;background:#faf7f0;border:1px solid #cfc5ba;padding:30px 28px 46px;box-shadow:0 3px 16px #39332f14;z-index:0}
+.lf-answer-heading{font:italic 26px/1.2 'Frames Serif',serif!important;color:var(--wine);margin:0 0 28px!important;padding-bottom:18px;border-bottom:1px solid #cfc5ba}
+.lf-answer-stamp{position:absolute;left:calc(50% - 24px);bottom:10px;width:48px;height:48px;display:grid;place-items:center;font:29px 'Frames Serif',serif;color:#f8e9cd;border:1px solid #dcbf86;border-radius:45% 48% 43% 47%;background:#642635;z-index:2;pointer-events:none;box-shadow:0 2px 4px #39182444}
+.lf-program .timeline-item::before{animation:lf-event-pulse 3.2s ease-out infinite}
+.lf-program .timeline-item:nth-child(2)::before{animation-delay:.45s}.lf-program .timeline-item:nth-child(3)::before{animation-delay:.9s}.lf-program .timeline-item:nth-child(4)::before{animation-delay:1.35s}.lf-program .timeline-item:nth-child(5)::before{animation-delay:1.8s}
+@keyframes lf-event-pulse{0%,65%,100%{box-shadow:0 0 0 5px #eee5dc,0 0 0 5px #702e3d00}28%{box-shadow:0 0 0 5px #eee5dc,0 0 0 13px #702e3d22}55%{box-shadow:0 0 0 5px #eee5dc,0 0 0 18px #702e3d00}}
+@supports(animation-timeline:view()){
+ .lf-program .timeline-item{animation-name:lf-event-arrive;animation-range:entry 0% entry 100%}
+ @keyframes lf-event-arrive{from{opacity:.15;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+ .lf-rsvp-postmark{animation:lf-postmark-arrive linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+ @keyframes lf-postmark-arrive{from{opacity:.3;transform:rotate(-30deg) scale(.8)}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+}
+@media(max-width:800px){.lf-rsvp{gap:30px}.lf-rsvp-copy{padding-top:0}.lf-rsvp-postmark{margin-bottom:23px;width:102px;height:102px}.lf-rsvp-envelope{width:100%;max-width:480px;justify-self:center}}
+@media(max-width:420px){.lf .lf-link{gap:14px;margin-top:20px}.lf .lf-link .lf-link-seal{width:58px;height:58px}.lf-link-label small{font-size:17px}.lf-rsvp .lf-form-paper{padding:25px 20px 42px}.lf-rsvp-envelope{padding-inline:10px}.lf-answer-heading{font-size:23px!important}.lf-footer p[data-block-id="footer-names"]{font-size:31px}}
+@media(prefers-reduced-motion:reduce){.lf *,.lf *::before,.lf *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.lf-program .timeline-item{opacity:1!important;transform:none!important}}
+/* Reserve room for feedback above the decorative envelope flap. */
+.lf-rsvp .lf-form-paper{padding-bottom:80px}
+
+/* Refinements after reviewing the invitation at desktop and mobile widths. */
+.lf-top>a:first-child{gap:0}
+.lf .lf-link{min-height:48px;gap:15px;margin-top:24px;padding:8px 0;border-bottom:1px solid var(--wine);font:14px/1.5 'Frames Sans',sans-serif}
+.lf .lf-link .lf-link-label{font:inherit;text-align:inherit}
+.lf .lf-link .lf-link-arrow{font:24px/1 'Frames Serif',serif;transition:transform .2s ease}
+.lf .lf-link:hover .lf-link-arrow{transform:translateY(3px)}
+.lf-letter .lf-prose{font-size:16px;line-height:1.8}
+.lf-letter .lf-sign{font-size:clamp(29px,3.5vw,38px)}
+.lf-dress{background:#f0ebe3;border-block:1px solid #d9ccbf}
+.lf-dress .lf-prose{max-width:540px}
+.lf .lf-lookbook{max-width:760px;margin-top:30px!important;padding:8px;background:#fffaf3;box-shadow:0 12px 28px #4b3d3422}
+.lf-lookbook img{height:auto;max-height:none;aspect-ratio:2.4;object-fit:cover;object-position:50% 57%;filter:none}
+.lf-palette-caption{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:31px!important;color:var(--wine);font:italic 22px/1.2 'Frames Serif',serif}
+.lf-palette-caption::before,.lf-palette-caption::after{content:'';display:block;width:42px;height:1px;background:#bda58d}
+.lf-dress .lf-swatches{display:flex;gap:13px;max-width:540px;margin-top:20px}
+.lf-dress .lf-swatches>div{font-size:11px;line-height:1.4;color:#675b53}
+.lf-dress .lf-swatches i{height:auto;aspect-ratio:1;width:min(100%,64px);margin:0 auto 9px;border-radius:50%;box-shadow:inset 0 0 0 1px #3b302020,0 3px 7px #3b302015}
+.lf-dress .lf-small{margin-top:22px}
+.lf-rsvp-card{width:100%;max-width:520px;justify-self:center;background:#faf7f0;border:1px solid #cfc5ba;box-shadow:0 10px 28px #39332f1a}
+.lf-rsvp .lf-rsvp-card .lf-form-paper{padding:38px 36px 40px;background:transparent;border:0;box-shadow:none}
+.lf-rsvp .lf-answer-heading{margin-bottom:24px!important}
+.lf-rsvp .lf-attending-fields{display:block}
+.lf-rsvp form:has(input[name="attendance"][value="no"]:checked) .lf-attending-fields{display:none}
+.lf-rsvp .lf-form-paper form>label,.lf-rsvp .lf-form-paper legend{font-size:14px}
+.lf-rsvp .lf-form-paper fieldset label{min-height:48px;font-size:14px}
+.lf-rsvp .lf-form-paper .lf-button{font-size:14px}
+.lf-coordinator-link{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;padding:5px 0;color:var(--wine);font:14px/1.5 'Frames Sans',sans-serif;text-decoration:underline;text-underline-offset:4px}
+.lf-coordinator-link:hover{color:#4d1f2a}
+.lf-coordinator-link:focus-visible{outline:2px solid var(--wine);outline-offset:4px}
+.lf-envelope{transition:visibility 0s .9s,background .25s .65s}
+.lf-envelope-half{transition:transform .7s cubic-bezier(.45,0,.2,1) .1s}
+.lf:has(.lf-pages :target) .lf-envelope,.lf:has(.lf-pages :target) .lf-envelope-toggle{display:none}
+.lf:has(.lf-pages :target) .lf-pages{visibility:visible}
+body:has(.lf-pages :target){overflow:auto}
+.lf-program .timeline-item::before,.lf-program .timeline::after{animation:none!important}
+@supports(animation-timeline:view()){
+ .lf-program .timeline-item{animation:lf-moment-softly-appear linear both!important;animation-timeline:view()!important;animation-range:entry 0% entry 38%!important}
+ @keyframes lf-moment-softly-appear{from{opacity:.7;transform:translateY(9px)}to{opacity:1;transform:none}}
+}
+@media(max-width:800px){
+ .lf{font-size:16px;line-height:1.65}
+ .lf-letter .lf-prose{font-size:16px;line-height:1.75}
+ .lf .lf-small,.lf-program .timeline-desc,.lf-wishes p{font-size:14px}
+ .lf-cover-note{font-size:14px}
+ .lf-rsvp{gap:22px}
+ .lf-rsvp-copy{padding-top:0}
+ .lf-rsvp-postmark{width:82px;height:82px;margin-bottom:12px}
+ .lf-rsvp-postmark span{font-size:12px}
+ .lf-rsvp-postmark b{font-size:24px}
+ .lf-rsvp .lf-rsvp-card .lf-form-paper{padding:28px 24px 32px}
+}
+@media(max-width:420px){
+ .lf{font-size:16px}
+ .lf-letter .lf-prose{font-size:16px}
+ .lf .lf-link{gap:12px;margin-top:18px}
+ .lf-cover-note{font-size:14px}
+ .lf-rsvp .lf-rsvp-card .lf-form-paper{padding:25px 20px 30px}
+}
+@media(max-width:800px){
+ .lf .lf-lookbook{margin-top:25px!important;padding:6px}
+ .lf-lookbook img{height:auto;aspect-ratio:2.4;object-position:50% 57%}
+ .lf-palette-caption{margin-top:27px!important}
+}
+@media(max-width:420px){
+ .lf-dress{padding-top:46px;padding-bottom:46px}
+ .lf-lookbook img{height:auto;aspect-ratio:2.4;object-position:50% 57%}
+ .lf-palette-caption{gap:10px;font-size:18px;white-space:nowrap}
+ .lf-palette-caption::before,.lf-palette-caption::after{width:23px}
+ .lf-dress .lf-swatches{gap:7px}
+ .lf-dress .lf-swatches>div{font-size:9px}
+ .lf-dress .lf-swatches i{margin-bottom:7px}
+}
+@media(prefers-reduced-motion:reduce){
+ .lf-program .timeline-item{animation:none!important;opacity:1!important;transform:none!important}
+ .lf-program .timeline-item::before,.lf-program .timeline::after{animation:none!important}
+}
+
+.lf-form-note{margin-top:14px!important;color:#675b53;font:12px/1.5 'Frames Sans',sans-serif}
+</style>
+</head>
+<body>
+<main class="lf">
+<input class="lf-envelope-toggle" id="lf-open-invitation" type="checkbox" aria-label="Открыть приглашение">
+<label class="lf-envelope" for="lf-open-invitation">
+ <span class="lf-envelope-half lf-envelope-left" aria-hidden="true"></span><span class="lf-envelope-half lf-envelope-right" aria-hidden="true"></span>
+ <span class="lf-envelope-seal" aria-hidden="true"></span>
+ <span class="lf-envelope-message"><span>Для наших любимых людей</span><strong>У вас приглашение</strong><span class="lf-envelope-action">Открыть приглашение</span><small>Нажмите на печать или кнопку</small></span>
+</label>
+<div class="lf-pages">
+<header class="lf-top"><a href="#lf-cover">Love in Frames</a><span>Приглашение на свадьбу</span><a class="lf-header-rsvp" href="#rsvp">Ваш ответ</a></header>
+<section class="lf-cover" id="lf-cover" aria-labelledby="lf-names">
+<div class="lf-cover-copy"><p class="lf-cover-invitation js-edit-title" data-block-id="hero-intro">Приглашаем разделить наше счастье</p><h1 id="lf-names" class="js-edit-title" data-block-id="hero-names">Анна & Дмитрий</h1><p class="lf-cover-note js-edit-textarea" data-block-id="hero-caption">Одна история. Тысячи мгновений.<br> И самый важный день — вместе с вами.</p><p class="lf-date js-edit-date" data-block-id="hero-date">25 июля 2027</p><a class="lf-link" href="#lf-letter"><span class="lf-link-label">Читать приглашение</span><span class="lf-link-arrow" aria-hidden="true">↓</span></a></div>
+<figure class="lf-cover-photo"><img src="./assets/couple.jpg" alt="Молодожёны целуются в светлом зале с арками" width="1600" height="2235" fetchpriority="high"><figcaption class="js-edit-title" data-block-id="photo-caption">Всё начинается с любви</figcaption></figure>
+</section>
+<section class="lf-letter lf-section" id="lf-letter"><p class="lf-script js-edit-title" data-block-id="invitation-heading">Дорогие, любимые, наши</p><h2 class="js-edit-title" data-block-id="invitation-title">Есть моменты,<br> которые хочется сохранить.</h2><p class="lf-prose js-edit-textarea" data-block-id="invitation-text">Случайные встречи, долгие разговоры, поездки без плана. Из таких маленьких кадров сложилась наша любовь.<br><br>Теперь впереди самый важный день — и мы хотим прожить его вместе с вами.</p><span class="lf-sign">С любовью, Анна и Дмитрий</span></section>
+<section class="lf-date-section lf-section" aria-labelledby="lf-date-title"><div><p class="lf-script">Один особенный день</p><h2 id="lf-date-title" class="js-edit-title" data-block-id="date-title">День,<br> который мы ждём.</h2><p class="lf-prose js-edit-textarea" data-block-id="date-copy">Пусть все дела немного подождут. Впереди — объятия, смех и фотографии, к которым мы будем возвращаться.</p><p class="lf-date-repeat">25.07.2027</p><span data-block-id="wedding-date" hidden>2027-07-25</span></div><div class="lf-calendar"><h3 class="lf-calendar-month">Июль 2027</h3><div class="lf-week" aria-hidden="true"><span>пн</span><span>вт</span><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span></div><div class="lf-calendar-days" aria-label="Календарь свадьбы"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span class="lf-selected" aria-label="25 июля — день свадьбы">25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div><p class="lf-script">Наш день. Наше маленькое навсегда.</p></div></section>
+<section class="lf-venue lf-section" aria-labelledby="lf-venue-heading"><figure class="lf-venue-photo"><img src="./assets/celebration.jpg" alt="Цветы и бокалы на праздничном столе" loading="lazy" width="1400" height="935"><figcaption class="js-edit-title" data-block-id="venue-caption">За одним столом с самыми близкими</figcaption></figure><div class="lf-venue-copy"><p class="lf-script">Место нашей встречи</p><h2 id="lf-venue-heading" class="js-edit-title" data-block-id="venue-name">Ресторан «Ривьера»</h2><p class="lf-prose js-edit-textarea" data-block-id="venue-description">Тёплый свет, уютная терраса и один длинный вечер с самыми близкими.</p><p class="js-edit-textarea" data-block-id="venue-address">Москва, Автозаводская улица, 18</p><span data-block-id="venue-lat" hidden>55.7042</span><span data-block-id="venue-lng" hidden>37.6395</span><a class="lf-button" data-venue-route="true" href="https://yandex.ru/maps/?text=Москва%2C%20Автозаводская%20улица%2C%2018" target="_blank" rel="noopener noreferrer">Построить маршрут</a><p class="lf-small js-edit-textarea" data-block-id="venue-note">Пожалуйста, приезжайте немного заранее, чтобы спокойно обняться и найти свой бокал.</p></div></section>
+<section class="lf-program lf-section" aria-labelledby="lf-program-title"><div class="lf-program-heading"><p class="lf-script">От первого объятия до последнего танца</p><h2 id="lf-program-title" class="js-edit-title" data-block-id="timeline-section-title">Время быть вместе.</h2></div><div class="timeline" data-block-id="timeline">
+<div class="timeline-item" data-timeline-index="0"><span class="timeline-time js-edit-time" data-block-id="timeline-0-time">15:30</span><div><h3 class="timeline-title js-edit-title" data-block-id="timeline-0-title">Собираемся вместе</h3><p class="timeline-desc js-edit-textarea" data-block-id="timeline-0-desc">Знакомимся, обнимаемся, пробуем первые закуски.</p></div></div>
+<div class="timeline-item" data-timeline-index="1"><span class="timeline-time js-edit-time" data-block-id="timeline-1-time">16:00</span><div><h3 class="timeline-title js-edit-title" data-block-id="timeline-1-title">Говорим «да»</h3><p class="timeline-desc js-edit-textarea" data-block-id="timeline-1-desc">Тот самый момент. Приготовьте улыбки и платочки.</p></div></div>
+<div class="timeline-item" data-timeline-index="2"><span class="timeline-time js-edit-time" data-block-id="timeline-2-time">17:00</span><div><h3 class="timeline-title js-edit-title" data-block-id="timeline-2-title">Ужинаем и смеёмся</h3><p class="timeline-desc js-edit-textarea" data-block-id="timeline-2-desc">Тосты, любимые истории и вкусный ужин.</p></div></div>
+<div class="timeline-item" data-timeline-index="3"><span class="timeline-time js-edit-time" data-block-id="timeline-3-time">19:00</span><div><h3 class="timeline-title js-edit-title" data-block-id="timeline-3-title">Танцуем без повода</h3><p class="timeline-desc js-edit-textarea" data-block-id="timeline-3-desc">Наш первый танец — и ваши лучшие движения.</p></div></div>
+<div class="timeline-item" data-timeline-index="4"><span class="timeline-time js-edit-time" data-block-id="timeline-4-time">22:00</span><div><h3 class="timeline-title js-edit-title" data-block-id="timeline-4-title">Сохраняем этот вечер</h3><p class="timeline-desc js-edit-textarea" data-block-id="timeline-4-desc">Последние объятия. До новых счастливых встреч.</p></div></div>
+</div></section>
+<figure class="lf-interlude"><img src="./assets/wedding.jpg" alt="Букет невесты в тёплом вечернем свете" loading="lazy" width="1800" height="1200"><figcaption class="js-edit-title" data-block-id="interlude-caption">Счастье — в простых мгновениях.</figcaption></figure>
+<section class="lf-dress lf-section" aria-labelledby="lf-dress-title"><p class="lf-script">Дресс-код</p><h2 id="lf-dress-title" class="js-edit-title" data-block-id="dress-code-title">В одном настроении</h2><p class="lf-prose js-edit-textarea" data-block-id="dress-code-text">Будем рады, если в ваших образах появятся оттенки нашей фотокниги. Выбирайте то, в чём вам легко обниматься и танцевать.</p><figure class="lf-lookbook"><img src="./assets/dresscode-reference.webp" alt="Три примера образов для гостей: светлое платье, костюм цвета тауп и бордовый наряд" loading="lazy" decoding="async" width="1086" height="1448"></figure><p class="lf-palette-caption">Палитра нашего дня</p><div class="lf-swatches" aria-label="Цветовая палитра">
+<div><i class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-0" style="background:#552a2b"></i><span class="js-edit-title" data-block-id="color-name-0">Винный</span></div><div><i class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-1" style="background:#a47874"></i><span class="js-edit-title" data-block-id="color-name-1">Пудра</span></div><div><i class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-2" style="background:#d8bca6"></i><span class="js-edit-title" data-block-id="color-name-2">Песок</span></div><div><i class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-3" style="background:#a58e7e"></i><span class="js-edit-title" data-block-id="color-name-3">Тауп</span></div><div><i class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-4" style="background:#7e8069"></i><span class="js-edit-title" data-block-id="color-name-4">Олива</span></div><div><i class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-5" style="background:#a8b1b6"></i><span class="js-edit-title" data-block-id="color-name-5">Голубой</span></div>
+</div><p class="lf-small js-edit-textarea" data-block-id="dress-code-note">Белый оставим невесте, а удобную обувь возьмём с собой.</p></section>
+<section class="lf-wishes lf-section"><h2 class="js-edit-title" data-block-id="wishes-title">Несколько тёплых слов</h2><div><h3 class="js-edit-title" data-block-id="gift-title">Вместо букета</h3><p class="js-edit-textarea" data-block-id="gift-text">Принесите открытку с тёплыми словами — мы вклеим её в наш семейный альбом.</p></div><div><h3 class="js-edit-title" data-block-id="coordinator-title">Сюрпризы и вопросы</h3><p class="js-edit-textarea" data-block-id="coordinator-contact">По вопросам праздника поможет Елизавета.</p><a class="lf-coordinator-link" href="tel:+791111111111">Позвонить Елизавете: 791111111111</a></div></section>
+<section class="lf-rsvp lf-section" id="rsvp" aria-labelledby="lf-rsvp-title"><div class="lf-rsvp-copy"><div class="lf-rsvp-postmark" aria-hidden="true"><span>С любовью</span><b>♡</b><span>ждём ваш ответ</span></div><p class="lf-script">В этой истории не хватает вас</p><h2 id="lf-rsvp-title" class="js-edit-title" data-block-id="rsvp-title">Оставим для вас<br> место за столом?</h2><p class="lf-prose js-edit-textarea" data-block-id="rsvp-copy">Пожалуйста, ответьте до 1 июля 2027 года. Это поможет нам подготовить праздник для каждого из вас.</p></div><div class="lf-rsvp-card"><div class="lf-form-paper"><p class="lf-answer-heading">Карточка вашего ответа</p><form id="rsvpForm"><label for="guestName">Ваше имя и фамилия</label><input id="guestName" name="name" autocomplete="name" disabled required maxlength="150" placeholder="Как к вам обращаться?"><fieldset><legend>Разделите с нами этот день?</legend><label><input type="radio" name="attendance" value="yes" disabled required> С радостью приду</label><label><input type="radio" name="attendance" value="no" disabled>К сожалению, не смогу</label></fieldset><div class="lf-attending-fields"><label for="guestCount">Количество гостей, включая вас</label><select id="guestCount" name="guests" disabled><option value="1">1 гость</option><option value="2">2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option></select><label for="foodPreference">Пожелания по меню</label><textarea id="foodPreference" name="food_preference" disabled rows="2" maxlength="500" placeholder="Предпочтения, которые нам важно учесть"></textarea></div><button class="lf-button" type="submit" disabled>Проверить ответ</button></form><p class="lf-form-note">Демонстрация: ответы не отправляются и не сохраняются.</p><noscript><p class="lf-form-note">Для проверки формы включите JavaScript.</p></noscript><p id="formMessage" role="status" aria-live="polite"></p><p id="rsvp-error" role="alert"></p></div></div></section>
+<footer class="lf-footer lf-section"><div class="lf-footer-photo"><img src="./assets/portrait.jpg" alt="Нежный поцелуй молодожёнов" loading="lazy" width="1000" height="667"></div><p class="lf-script js-edit-title" data-block-id="footer-script">Лучшие кадры — впереди</p><h2 class="js-edit-title" data-block-id="footer-title">Этот день<br> останется с нами.</h2><p class="js-edit-title" data-block-id="footer-names">С любовью, Анна и Дмитрий</p></footer>
+</div>
+</main>
+<script>
+const form = document.getElementById('rsvpForm');
+const attendingFields = form.querySelector('.lf-attending-fields');
+const nameField = form.querySelector('#guestName');
+form.querySelectorAll('input, select, textarea, button').forEach(field => { field.disabled = false; });
+function syncAttendance() {
+  const declined = form.querySelector('input[name="attendance"][value="no"]').checked;
+  attendingFields.querySelectorAll('input, select, textarea').forEach(field => { field.disabled = declined; });
+}
+form.addEventListener('change', syncAttendance);
+nameField.addEventListener('input', () => nameField.setCustomValidity(''));
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  if (!nameField.value.trim()) {
+    nameField.setCustomValidity('Пожалуйста, укажите имя и фамилию.');
+    nameField.reportValidity();
+    return;
+  }
+  document.getElementById('formMessage').textContent = 'Это демонстрация. Ответ не отправлен и не сохранён.';
+});
+syncAttendance();
+</script>
+</body></html>

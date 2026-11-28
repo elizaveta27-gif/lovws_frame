@@ -1,0 +1,13 @@
+Demo photographs downloaded for this template. Do not imply that pictured people are the named couple.
+couple.jpg: https://www.pexels.com/photo/elegant-happy-newlywed-couple-kissing-in-elegant-hall-5690195/
+portrait.jpg: https://www.pexels.com/photo/photo-of-a-couple-kissing-12707663/ (unused alternate)
+Pexels license: https://www.pexels.com/license/
+wedding.jpg: https://images.unsplash.com/photo-1519741497674-611481863552
+celebration.jpg: https://images.unsplash.com/photo-1511795409834-ef04bbd61622
+Unsplash license: https://unsplash.com/license
+
+Marck Script font: Google Fonts, https://fonts.google.com/specimen/Marck+Script (SIL Open Font License).
+dresscode-palette.png / .webp: AI-generated for this invitation template.
+
+envelope.webp: AI-generated burgundy embossed gatefold with gold wax seal, inspired by user reference.
+Font alternatives: Bad Script, Caveat, Oranienbaum, Prata, Cormorant Infant from Google Fonts. Original OFL licenses included beside font files.
